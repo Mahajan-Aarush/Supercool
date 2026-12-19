@@ -69,8 +69,8 @@ public class Pistol : MonoBehaviour
         transform.localRotation = Quaternion.Slerp(transform.localRotation, target_rotation, sway_speed * Time.deltaTime);
 
         // positional sway (doesn't work properly yet)
-        Vector3 target_position = hand_transform.localPosition;
+        //Vector3 target_position = hand_transform.localPosition;
 
-        transform.localPosition = Vector3.Lerp(transform.localPosition, target_position, sway_speed * Time.deltaTime);
+        //transform.localPosition = Vector3.Lerp(transform.localPosition, target_position, sway_speed * Time.deltaTime);
     }
 }
