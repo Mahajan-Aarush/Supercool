@@ -666,9 +666,9 @@ MonoBehaviour:
   playerCamera: {fileID: 2992902333734888069}
   gravity: 15
   speed: 6
-  walk_speed: 6
-  sprint_speed: 8
-  jump_speed: 1.5
+  walk_speed: 8
+  sprint_speed: 12
+  jump_speed: 2
   groundCheck: {fileID: 4298478981905341810}
   groundDistance: 0.3
   GroundLayer:
